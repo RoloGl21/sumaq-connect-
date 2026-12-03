@@ -10,7 +10,7 @@ Tecnología base: **CITALIA** (automatización con IA para negocios).
 
 ## Cómo verlo
 
-- **Versión web (GitHub Pages):** abre el enlace de Pages del repositorio (sección *About*). Funciona en modo demostración: se puede usar todo, pero los cambios no se guardan y la IA no está activa.
+- **Versión web (GitHub Pages):** https://rologl21.github.io/sumaq-connect-/ . Funciona en modo demostración: se puede usar todo, pero los cambios no se guardan y la IA no está activa.
 - **Versión completa (base de datos + IA):** la app publicada en Claude. Pide acceso al administrador del proyecto.
 - **En tu computadora:** descarga el repositorio y abre `index.html` en el navegador.
 
