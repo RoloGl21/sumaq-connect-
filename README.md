@@ -10,7 +10,7 @@ Tecnología base: **CITALIA** (automatización con IA para negocios).
 
 ## Cómo verlo
 
-- **Versión web (GitHub Pages):** https://rologl21.github.io/sumaq-connect-/ . Funciona en modo demostración: se puede usar todo, pero los cambios no se guardan y la IA no está activa.
+- **Versión web (GitHub Pages):** https://rologl21.github.io/sumaq-connect-/ . Funciona de forma autónoma: todos los módulos operan y los cambios se guardan en el navegador de quien lo usa (botón «Restablecer datos de ejemplo» para volver al inicio). El agente de WhatsApp, las campañas y la recomendación de reposición usan un motor de reglas local que responde, recomienda y registra pedidos sin conexión a la IA.
 - **Versión completa (base de datos + IA):** la app publicada en Claude. Pide acceso al administrador del proyecto.
 - **En tu computadora:** descarga el repositorio y abre `index.html` en el navegador.
 
